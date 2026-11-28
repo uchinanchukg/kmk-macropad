@@ -1,0 +1,81 @@
+# KMK Macropad
+
+Firmware for a DIY 20-key macropad (4 columns × 5 rows) with two rotary encoders and an 8-LED RGB strip. It runs [KMK](https://github.com/KMKfw/kmk_firmware) on CircuitPython on a Raspberry Pi Pico (RP2040).
+
+Each layer has its own LED colour, animation, speed and brightness, so you can tell which layer is active at a glance.
+
+## Hardware
+
+| Part | Pins |
+|---|---|
+| Columns | GP27, GP26, GP22, GP21 |
+| Rows | GP7, GP9, GP10, GP11, GP12 |
+| Diodes | COL2ROW |
+| Encoder 1 (volume) | GP19, GP18 |
+| Encoder 2 (screen brightness) | GP17, GP16 |
+| RGB strip (8 × WS2812, GRB) | GP28 |
+
+## Layers
+
+The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `Layer 3`.
+
+| Layer | Use | LEDs |
+|---|---|---|
+| 0 | Windows shortcuts | purple, breathing |
+| 1 | Number pad | blue, breathing |
+| 2 | Navigation | green, knight |
+| 3 | macOS shortcuts | rainbow |
+
+### Layer 0: Windows
+
+| | | | |
+|---|---|---|---|
+| Esc | Ctrl+1 | Ctrl+2 | Win+Shift+S |
+| Undo | Cut | Copy | Paste |
+| Redo | Backspace | Delete | Enter |
+| Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
+
+### Layer 1: Number pad
+
+| | | | |
+|---|---|---|---|
+| / | 7 | 8 | 9 |
+| * | 4 | 5 | 6 |
+| - | 1 | 2 | 3 |
+| + | 0 | . | Enter |
+
+### Layer 2: Navigation
+
+| | | | |
+|---|---|---|---|
+| Esc | Home | (none) | End |
+| Page Up | Page Up | Up | Page Down |
+| Page Down | Left | Down | Right |
+| Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
+
+### Layer 3: macOS
+
+| | | | |
+|---|---|---|---|
+| Esc | Cmd+Z | Cmd+X | Cmd+Shift+S |
+| Undo | Cut | Copy | Paste |
+| Redo | Backspace | Delete | Enter |
+| Cmd+Tab | Cmd+Shift+Left | Play/Pause | Mute |
+
+## Setup
+
+1. Install [CircuitPython](https://circuitpython.org/board/raspberry_pi_pico/) on the Pico. This build was used with CircuitPython 9.2.4.
+2. Copy the `kmk` folder from [KMK](https://github.com/KMKfw/kmk_firmware) to the root of the `CIRCUITPY` drive.
+3. Copy `neopixel.py` from the [Adafruit CircuitPython Bundle](https://circuitpython.org/libraries) to the root of the drive.
+4. Copy `code.py` from this repo to the root of the drive. The board restarts and runs it.
+
+## Changing the LEDs
+
+Edit `LAYER_RGB` in `code.py`. Each entry is `(hue, animation mode, speed, brightness)`:
+
+- **Hue (0-255):** 0 red, 85 green, 127 teal, 170 blue, 230 purple.
+- **Modes:** `STATIC`, `BREATHING`, `RAINBOW`, `BREATHING_RAINBOW`, `KNIGHT`, `SWIRL`.
+- **Speed:** higher is faster, up to 10. Decimals such as 0.5 run slower than 1.
+- **Brightness (0-255):** in breathing modes this is the peak of each pulse.
+
+The settings in `RGB(...)` are what the LEDs show at power-on, so keep them matching layer 0.
