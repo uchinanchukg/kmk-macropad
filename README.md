@@ -48,16 +48,16 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 
 | | | | |
 |---|---|---|---|
-| Esc | Home | Home | End |
-| Page Up | Page Up | Up | Page Down |
-| Page Down | Left | Down | Right |
+| Esc | Home | Up | End |
+| Page Up | Left | Down | Right |
+| Page Down | Page Up | Home | Page Down |
 | Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
 
 ### Layer 3: macOS
 
 | | | | |
 |---|---|---|---|
-| Esc | Cmd+Z | Cmd+X | Cmd+Shift+S |
+| Esc | Ctrl+Up (Mission Control) | Ctrl+Down (App windows) | Cmd+Shift+S |
 | Undo | Cut | Copy | Paste |
 | Redo | Backspace | Delete | Enter |
 | Cmd+Tab | Cmd+Shift+Left | Play/Pause | Mute |

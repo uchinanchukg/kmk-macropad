@@ -15,7 +15,7 @@ rgb = RGB(
     rgb_order=(1, 0, 2),
     hue_default=230,
     sat_default=255,
-    val_default=10,   # brightness (0-255)
+    val_default=50,   # brightness (0-255)
     val_limit=255,
     animation_mode=AnimationModes.BREATHING,
     animation_speed=5,
@@ -28,10 +28,10 @@ rgb = RGB(
 # Speed: higher is faster, max 10. Decimals like 0.5 go slower than 1; 0 freezes.
 # Brightness (0-255): 128 is half. In breathing modes it's the peak of each pulse.
 LAYER_RGB = {
-    0: (230, AnimationModes.BREATHING, 5, 10),   # Base: purple, breathing
-    1: (170, AnimationModes.BREATHING, 10, 10),  # Number pad: blue, breathing
-    2: (85, AnimationModes.KNIGHT, 0.5, 10),     # Navigation: green, knight
-    3: (230, AnimationModes.RAINBOW, 5, 50),     # macOS: rainbow, brighter than other layers
+    0: (230, AnimationModes.BREATHING, 5, 50),   # Base: purple, breathing
+    1: (170, AnimationModes.BREATHING, 10, 50),  # Number pad: blue, breathing
+    2: (85, AnimationModes.KNIGHT, 1, 50),     # Navigation: green, knight
+    3: (230, AnimationModes.RAINBOW, 5, 100),     # macOS: rainbow, brighter than other layers
 }
 
 
@@ -99,14 +99,14 @@ keyboard.keymap = [
     ],
     [  # Layer 2: Navigation
         KC.TO(0),               KC.TO(1),                  KC.TO(2),            KC.TO(3),
-        KC.ESC,                 KC.HOME,                   KC.HOME,             KC.END,
-        KC.PGUP,                KC.PGUP,                   KC.UP,               KC.PGDN,
-        KC.PGDN,                KC.LEFT,                   KC.DOWN,             KC.RIGHT,
+        KC.ESC,                 KC.HOME,                   KC.UP,               KC.END,
+        KC.PGUP,                KC.LEFT,                   KC.DOWN,             KC.RIGHT,
+        KC.PGDN,                KC.PGUP,                   KC.HOME,             KC.PGDN,
         KC.LALT(KC.TAB),        KC.LGUI(KC.LSFT(KC.LEFT)), KC.MEDIA_PLAY_PAUSE, KC.AUDIO_MUTE,
     ],
     [  # Layer 3: macOS shortcuts
         KC.TO(0),               KC.TO(1),                  KC.TO(2),            KC.TO(3),
-        KC.ESC,                 KC.LGUI(KC.Z),             KC.LGUI(KC.X),       KC.LGUI(KC.LSFT(KC.S)),
+        KC.ESC,                 KC.LCTL(KC.UP),            KC.LCTL(KC.DOWN),    KC.LGUI(KC.LSFT(KC.S)),
         KC.LGUI(KC.Z),          KC.LGUI(KC.X),             KC.LGUI(KC.C),       KC.LGUI(KC.V),
         KC.LGUI(KC.LSFT(KC.Z)), KC.BSPC,                   KC.DEL,              KC.ENT,
         KC.LGUI(KC.TAB),        KC.LGUI(KC.LSFT(KC.LEFT)), KC.MEDIA_PLAY_PAUSE, KC.AUDIO_MUTE,
