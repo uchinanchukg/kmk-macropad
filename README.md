@@ -66,8 +66,9 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 
 1. Install [CircuitPython](https://circuitpython.org/board/raspberry_pi_pico/) on the Pico. This build was used with CircuitPython 9.2.4.
 2. Copy the `kmk` folder from [KMK](https://github.com/KMKfw/kmk_firmware) to the root of the `CIRCUITPY` drive.
-3. Copy `neopixel.py` from the [Adafruit CircuitPython Bundle](https://circuitpython.org/libraries) to the root of the drive.
-4. Copy `code.py` from this repo to the root of the drive. The board restarts and runs it.
+3. Copy `code.py` and `neopixel.py` from this repo to the root of the drive. The board restarts and runs `code.py`.
+
+`neopixel.py` is the LED driver (version 6.3.15) from the [Adafruit CircuitPython Bundle](https://circuitpython.org/libraries), included here under its MIT license.
 
 ## Changing the LEDs
 
