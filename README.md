@@ -48,9 +48,9 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 
 | | | | |
 |---|---|---|---|
-| Esc | Home | Up | End |
+| Esc | Page Up | Up | Page Down |
 | Page Up | Left | Down | Right |
-| Page Down | Page Up | Home | Page Down |
+| Page Down | Home | Home | End |
 | Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
 
 ### Layer 3: macOS

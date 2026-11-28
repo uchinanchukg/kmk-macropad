@@ -99,9 +99,9 @@ keyboard.keymap = [
     ],
     [  # Layer 2: Navigation
         KC.TO(0),               KC.TO(1),                  KC.TO(2),            KC.TO(3),
-        KC.ESC,                 KC.HOME,                   KC.UP,               KC.END,
+        KC.ESC,                 KC.PGUP,                   KC.UP,               KC.PGDN,
         KC.PGUP,                KC.LEFT,                   KC.DOWN,             KC.RIGHT,
-        KC.PGDN,                KC.PGUP,                   KC.HOME,             KC.PGDN,
+        KC.PGDN,                KC.HOME,                   KC.HOME,             KC.END,
         KC.LALT(KC.TAB),        KC.LGUI(KC.LSFT(KC.LEFT)), KC.MEDIA_PLAY_PAUSE, KC.AUDIO_MUTE,
     ],
     [  # Layer 3: macOS shortcuts
