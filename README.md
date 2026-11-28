@@ -48,7 +48,7 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 
 | | | | |
 |---|---|---|---|
-| Esc | Home | (none) | End |
+| Esc | Home | Home | End |
 | Page Up | Page Up | Up | Page Down |
 | Page Down | Left | Down | Right |
 | Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
