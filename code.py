@@ -13,7 +13,7 @@ rgb = RGB(
     pixel_pin=board.GP28,
     num_pixels=8,
     rgb_order=(1, 0, 2),
-    hue_default=230,
+    hue_default=180,
     sat_default=255,
     val_default=50,   # brightness (0-255)
     val_limit=255,
@@ -28,10 +28,10 @@ rgb = RGB(
 # Speed: higher is faster, max 10. Decimals like 0.5 go slower than 1; 0 freezes.
 # Brightness (0-255): 128 is half. In breathing modes it's the peak of each pulse.
 LAYER_RGB = {
-    0: (230, AnimationModes.BREATHING, 5, 50),   # Base: purple, breathing
+    0: (180, AnimationModes.BREATHING, 5, 50),   # Base: purple, breathing
     1: (170, AnimationModes.BREATHING, 10, 50),  # Number pad: blue, breathing
     2: (85, AnimationModes.KNIGHT, 1, 50),     # Navigation: green, knight
-    3: (230, AnimationModes.RAINBOW, 5, 100),     # macOS: rainbow, brighter than other layers
+    3: (230, AnimationModes.RAINBOW, 5, 120),     # macOS: rainbow, brighter than other layers
 }
 
 
