@@ -33,7 +33,7 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 | Esc | Ctrl+1 | Ctrl+2 | Win+Shift+S |
 | Undo | Cut | Copy | Paste |
 | Redo | Backspace | Delete | Enter |
-| Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
+| Alt+Tab | Win+Shift+Left | Mic mute (Win+Alt+K) | Mute |
 
 ### Layer 1: Number pad
 
@@ -51,7 +51,7 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 | Esc | Page Up | Up | Page Down |
 | Page Up | Left | Down | Right |
 | Page Down | Home | Home | End |
-| Alt+Tab | Win+Shift+Left | Play/Pause | Mute |
+| Alt+Tab | Win+Shift+Left | Mic mute (Win+Alt+K) | Mute |
 
 ### Layer 3: macOS
 
@@ -60,7 +60,7 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 | Esc | Ctrl+Up (Mission Control) | Ctrl+Down (App windows) | Cmd+Shift+S |
 | Undo | Cut | Copy | Paste |
 | Redo | Backspace | Delete | Enter |
-| Cmd+Tab | Cmd+Shift+Left | Play/Pause | Mute |
+| Cmd+Tab | Cmd+Shift+Left | Teams mic mute (Cmd+Shift+M) | Mute |
 
 ## Setup
 
