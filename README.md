@@ -11,8 +11,8 @@ Each layer has its own LED colour, animation, speed and brightness, so you can t
 | Columns | GP27, GP26, GP22, GP21 |
 | Rows | GP7, GP9, GP10, GP11, GP12 |
 | Diodes | COL2ROW |
-| Encoder A: volume (navigation layer: Alt+Left / Alt+Right) | GP19, GP18 |
-| Encoder B: screen brightness (navigation layer: Up / Down) | GP17, GP16 |
+| Encoder 1: screen brightness (navigation layer: Up / Down) | GP17, GP16 |
+| Encoder 2: volume (navigation layer: Alt+Left / Alt+Right) | GP19, GP18 |
 | RGB strip (8 × WS2812, GRB) | GP28 |
 
 ## Layers
