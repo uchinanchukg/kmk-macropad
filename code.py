@@ -6,6 +6,7 @@ from kmk.modules.layers import Layers
 from kmk.extensions.rgb import RGB, AnimationModes
 from kmk.extensions.media_keys import MediaKeys
 from kmk.modules.encoder import EncoderHandler
+from kmk.modules.mouse_keys import MouseKeys
 
 # ----- RGB LED strip -----
 # Boot settings. These should match layer 0 in LAYER_RGB below.
@@ -59,6 +60,8 @@ keyboard = KMKKeyboard()
 keyboard.extensions.append(rgb)
 keyboard.extensions.append(MediaKeys())
 keyboard.modules.append(RGBLayers())
+keyboard.modules.append(MouseKeys())
+
 
 # Matrix: 4 columns x 5 rows
 keyboard.col_pins = (board.GP27, board.GP26, board.GP22, board.GP21)
@@ -70,14 +73,14 @@ keyboard.diode_orientation = DiodeOrientation.COL2ROW
 encoder_handler = EncoderHandler()
 keyboard.modules.append(encoder_handler)
 encoder_handler.pins = (
-    (board.GP19, board.GP18, None, False),
     (board.GP17, board.GP16, None, False),
+    (board.GP19, board.GP18, None, False),
 )
 encoder_handler.map = [
-    ((KC.VOLD, KC.VOLU, KC.NO), (KC.BRID, KC.BRIU, KC.NO)),  # layer 0
-    ((KC.VOLD, KC.VOLU, KC.NO), (KC.BRID, KC.BRIU, KC.NO)),  # layer 1
-    ((KC.VOLD, KC.VOLU, KC.NO), (KC.BRID, KC.BRIU, KC.NO)),  # layer 2
-    ((KC.VOLD, KC.VOLU, KC.NO), (KC.BRID, KC.BRIU, KC.NO)),  # layer 3
+    ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 0
+    ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 1
+    ((KC.UP,   KC.DOWN, KC.NO), (KC.LALT(KC.LEFT), KC.LALT(KC.RIGHT), KC.NO)),   # layer 2
+    ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 3
 ]
 
 # ----- Keymap -----
@@ -100,8 +103,8 @@ keyboard.keymap = [
     [  # Layer 2: Navigation
         KC.TO(0),               KC.TO(1),                  KC.TO(2),               KC.TO(3),
         KC.ESC,                 KC.HOME,                   KC.HOME,                KC.END,
-        KC.PGUP,                KC.PGUP,                   KC.UP,                  KC.PGDN,
-        KC.PGDN,                KC.LEFT,                   KC.DOWN,                KC.RIGHT,
+        KC.MW_UP,               KC.PGUP,                   KC.UP,                  KC.PGDN,
+        KC.MW_DN,               KC.LEFT,                   KC.DOWN,                KC.RIGHT,
         KC.LALT(KC.TAB),        KC.LGUI(KC.LSFT(KC.LEFT)), KC.LGUI(KC.LALT(KC.K)), KC.AUDIO_MUTE,
     ],
     [  # Layer 3: macOS shortcuts
