@@ -60,8 +60,7 @@ keyboard = KMKKeyboard()
 keyboard.extensions.append(rgb)
 keyboard.extensions.append(MediaKeys())
 keyboard.modules.append(RGBLayers())
-keyboard.modules.append(MouseKeys())
-
+keyboard.modules.append(MouseKeys())  # scroll wheel keys (KC.MW_UP / KC.MW_DN)
 
 # Matrix: 4 columns x 5 rows
 keyboard.col_pins = (board.GP27, board.GP26, board.GP22, board.GP21)
@@ -69,7 +68,9 @@ keyboard.row_pins = (board.GP7, board.GP9, board.GP10, board.GP11, board.GP12)
 keyboard.diode_orientation = DiodeOrientation.COL2ROW
 
 # ----- Encoders -----
-# Encoder 1: volume. Encoder 2: screen brightness. Same on every layer.
+# Encoder 1 (GP17/GP16): screen brightness. Navigation layer: Up / Down.
+# Encoder 2 (GP19/GP18): volume. Navigation layer: Alt+Left / Alt+Right.
+# Each map entry is (turn one way, turn other way, press) for encoder 1, then encoder 2.
 encoder_handler = EncoderHandler()
 keyboard.modules.append(encoder_handler)
 encoder_handler.pins = (
@@ -79,7 +80,7 @@ encoder_handler.pins = (
 encoder_handler.map = [
     ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 0
     ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 1
-    ((KC.UP,   KC.DOWN, KC.NO), (KC.LALT(KC.LEFT), KC.LALT(KC.RIGHT), KC.NO)),   # layer 2
+    ((KC.UP,   KC.DOWN, KC.NO), (KC.LALT(KC.LEFT), KC.LALT(KC.RIGHT), KC.NO)),  # layer 2
     ((KC.BRID, KC.BRIU, KC.NO), (KC.VOLD,          KC.VOLU,           KC.NO)),  # layer 3
 ]
 
