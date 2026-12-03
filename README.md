@@ -31,8 +31,8 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 | | | | |
 |---|---|---|---|
 | Esc | Ctrl+1 | Ctrl+2 | Win+Shift+S |
-| Undo | Cut | Copy | Paste |
 | Redo | Backspace | Delete | Enter |
+| Undo | Cut | Copy | Paste |
 | Alt+Tab | Win+Shift+Left | Mic mute (Win+Alt+K) | Mute |
 
 ### Layer 1: Number pad
@@ -41,16 +41,16 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 |---|---|---|---|
 | / | 7 | 8 | 9 |
 | * | 4 | 5 | 6 |
-| - | 1 | 2 | 3 |
-| + | 0 | . | Enter |
+| + | 1 | 2 | 3 |
+| - | 0 | . | Enter |
 
 ### Layer 2: Navigation
 
 | | | | |
 |---|---|---|---|
-| Esc | Page Up | Up | Page Down |
-| Page Up | Left | Down | Right |
-| Page Down | Home | Home | End |
+| Esc | Home | Home | End |
+| Page Up | Page Up | Up | Page Down |
+| Page Down | Left | Down | Right |
 | Alt+Tab | Win+Shift+Left | Mic mute (Win+Alt+K) | Mute |
 
 ### Layer 3: macOS
@@ -58,8 +58,8 @@ The top row on every layer switches layers: `Layer 0`, `Layer 1`, `Layer 2`, `La
 | | | | |
 |---|---|---|---|
 | Esc | Ctrl+Up (Mission Control) | Ctrl+Down (App windows) | Cmd+Shift+S |
-| Undo | Cut | Copy | Paste |
 | Redo | Backspace | Delete | Enter |
+| Undo | Cut | Copy | Paste |
 | Cmd+Tab | Cmd+Shift+Left | Teams mic mute (Cmd+Shift+M) | Mute |
 
 ## Setup
