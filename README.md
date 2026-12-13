@@ -80,3 +80,5 @@ Edit `LAYER_RGB` in `code.py`. Each entry is `(hue, animation mode, speed, brigh
 - **Brightness (0-255):** in breathing modes this is the peak of each pulse.
 
 The settings in `RGB(...)` are what the LEDs show at power-on, so keep them matching layer 0.
+
+The firmware in this repo is licensed under the MIT License (see `LICENSE`). `neopixel.py` keeps its own MIT license from Adafruit.
