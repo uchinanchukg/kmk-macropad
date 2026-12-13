@@ -9,7 +9,6 @@ This build is based on the macropad by [tinyboatproductions on Instructables](ht
 
 - **Handwired.** There is no PCB. The keys, diodes and encoders are wired point to point.
 - **Two rotary encoders.** I tried four encoders with four rows of keys. I settled on two encoders and the 4 × 5 key grid, which is what this firmware targets.
-- **Per-layer lighting and layers.** The four layers (Windows, number pad, navigation, macOS), their key assignments and the per-layer LED colours and animations are my own.
 
 ## Hardware
 
